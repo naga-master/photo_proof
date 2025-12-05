@@ -1,0 +1,24 @@
+__pycache__/
+__pycache__/*
+__pycache__
+uploads/*
+logs/*
+logs/
+venv
+venv/*
+.venv
+.venv/*
+# photo_proof.db
+uploads/projects
+uploads/variants
+uploads/chunks
+uploads/chunks/*
+uploads/projects/*
+uploads/variants/*
+tmpchunk.bin
+uvicorn.out
+*.log
+logs/*.log
+/logs/photo_proof_api.log
+*.db
+photo_proof.db
